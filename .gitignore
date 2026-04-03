@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.env.*
+
+# Secretos y sesión local (no subir a GitHub)
+data/webhook.json
+data/session_state.json
+
+# Vídeos / medios pesados (opcional: quita la línea si quieres versionar el mp4)
+*.mp4
+
+# IDE
+.idea/
+.vscode/
+*.swp

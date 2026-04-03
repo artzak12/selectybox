@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "port": 8765,
+  "shared_secret": "genera-un-secreto-largo-y-unico",
+  "shopify_webhook_secret": "pega-aqui-el-signing-secret-del-webhook-de-shopify",
+  "product_map": {
+    "TU_PRODUCT_ID": "textil_l",
+    "TU_VARIANT_ID": "textil_xl",
+    "TU-SKU-EJEMPLO": "new_l"
+  }
+}
